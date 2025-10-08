@@ -17,7 +17,7 @@ module.exports = {
     
   new HtmlWebpackPlugin({
     template: path.resolve(__dirname, 'public/index.html'), 
-     //以什么为模板  新的html结构与原先一样并且自动引入打包资源
+     //以什么为模板  新的html结构与原先一样并且自动引入打包资源里面的main.js
     filename: 'index.html',
   }),
   ],
@@ -35,5 +35,7 @@ module.exports = {
    host: 'localhost',
     open: true,
     port: 3000,
+    //hot:false    //关闭HRM
   },
+  devtool: 'source-map',
 };
